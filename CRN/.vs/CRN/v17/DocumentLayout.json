@@ -1,0 +1,1046 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Practice\\CrnAssessment\\CRN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8B44B-4D30-4697-ABD8-9EED4F3704B9}|API.Tests\\API.Tests.csproj|d:\\practice\\crnassessment\\crn\\api.tests\\controllers\\productcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F8B44B-4D30-4697-ABD8-9EED4F3704B9}|API.Tests\\API.Tests.csproj|solutionrelative:api.tests\\controllers\\productcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8B44B-4D30-4697-ABD8-9EED4F3704B9}|API.Tests\\API.Tests.csproj|d:\\practice\\crnassessment\\crn\\api.tests\\integration\\productapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F8B44B-4D30-4697-ABD8-9EED4F3704B9}|API.Tests\\API.Tests.csproj|solutionrelative:api.tests\\integration\\productapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|d:\\practice\\crnassessment\\crn\\application.tests\\validaters\\registervalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|solutionrelative:application.tests\\validaters\\registervalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|d:\\practice\\crnassessment\\crn\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|d:\\practice\\crnassessment\\crn\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|solutionrelative:api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|d:\\practice\\crnassessment\\crn\\api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|solutionrelative:api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A44025-BB61-46B2-83E3-49C59B089242}|Infrastructure.Tests\\Infrastructure.Tests.csproj|d:\\practice\\crnassessment\\crn\\infrastructure.tests\\jwt\\jwtservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A44025-BB61-46B2-83E3-49C59B089242}|Infrastructure.Tests\\Infrastructure.Tests.csproj|solutionrelative:infrastructure.tests\\jwt\\jwtservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\identity\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\identity\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|d:\\practice\\crnassessment\\crn\\application.tests\\services\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|solutionrelative:application.tests\\services\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A44025-BB61-46B2-83E3-49C59B089242}|Infrastructure.Tests\\Infrastructure.Tests.csproj|d:\\practice\\crnassessment\\crn\\infrastructure.tests\\repositories\\productrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A44025-BB61-46B2-83E3-49C59B089242}|Infrastructure.Tests\\Infrastructure.Tests.csproj|solutionrelative:infrastructure.tests\\repositories\\productrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|d:\\practice\\crnassessment\\crn\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|d:\\practice\\crnassessment\\crn\\application.tests\\services\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|solutionrelative:application.tests\\services\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|d:\\practice\\crnassessment\\crn\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|d:\\practice\\crnassessment\\crn\\api\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|solutionrelative:api\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\validators\\createproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\validators\\createproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\iitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\repositories\\itemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\repositories\\itemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|d:\\practice\\crnassessment\\crn\\api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|solutionrelative:api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|d:\\practice\\crnassessment\\crn\\api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{53CCF396-D5EE-448F-8817-525CC65DD937}|API\\API.csproj|solutionrelative:api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\identity\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\identity\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\configurations\\refreshtokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\configurations\\refreshtokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|d:\\practice\\crnassessment\\crn\\domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\mapping\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\mapping\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\iitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\services\\itemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\services\\itemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\mapping\\itemprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\mapping\\itemprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\updateitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\updateitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\configurations\\itemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\configurations\\itemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\createitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\createitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|d:\\practice\\crnassessment\\crn\\domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|d:\\practice\\crnassessment\\crn\\domain\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|d:\\practice\\crnassessment\\crn\\infrastructure\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D566C417-2323-45AF-A3A8-5964E3EF3512}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A44025-BB61-46B2-83E3-49C59B089242}|Infrastructure.Tests\\Infrastructure.Tests.csproj|d:\\practice\\crnassessment\\crn\\infrastructure.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A44025-BB61-46B2-83E3-49C59B089242}|Infrastructure.Tests\\Infrastructure.Tests.csproj|solutionrelative:infrastructure.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|d:\\practice\\crnassessment\\crn\\application.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1259E5-B1F0-4A8B-8D19-BDF3CD638CE4}|Application.Tests\\Application.Tests.csproj|solutionrelative:application.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|d:\\practice\\crnassessment\\crn\\domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A103A481-BD5A-409B-9FCF-97F8D7C81080}|Domain\\Domain.csproj|solutionrelative:domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|d:\\practice\\crnassessment\\crn\\application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0C3E7EC-9952-445A-B500-A3DAEBBA6069}|Application\\Application.csproj|solutionrelative:application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 286,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "API.csproj",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API\\API.csproj",
+              "RelativeDocumentMoniker": "API\\API.csproj",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API\\API.csproj",
+              "RelativeToolTip": "API\\API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-14T06:03:33.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductApiTests.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API.Tests\\Integration\\ProductApiTests.cs",
+              "RelativeDocumentMoniker": "API.Tests\\Integration\\ProductApiTests.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API.Tests\\Integration\\ProductApiTests.cs",
+              "RelativeToolTip": "API.Tests\\Integration\\ProductApiTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:29:34.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterValidatorTests.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\Validaters\\RegisterValidatorTests.cs",
+              "RelativeDocumentMoniker": "Application.Tests\\Validaters\\RegisterValidatorTests.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\Validaters\\RegisterValidatorTests.cs",
+              "RelativeToolTip": "Application.Tests\\Validaters\\RegisterValidatorTests.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwBcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:17:45.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductControllerTests.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API.Tests\\Controllers\\ProductControllerTests.cs",
+              "RelativeDocumentMoniker": "API.Tests\\Controllers\\ProductControllerTests.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API.Tests\\Controllers\\ProductControllerTests.cs",
+              "RelativeToolTip": "API.Tests\\Controllers\\ProductControllerTests.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:09:59.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T04:24:51.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:48:13.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterValidator.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Validators\\RegisterValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\RegisterValidator.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Validators\\RegisterValidator.cs",
+              "RelativeToolTip": "Application\\Validators\\RegisterValidator.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:32:18.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\RegisterDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:17:40.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtServiceTests.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure.Tests\\Jwt\\JwtServiceTests.cs",
+              "RelativeDocumentMoniker": "Infrastructure.Tests\\Jwt\\JwtServiceTests.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure.Tests\\Jwt\\JwtServiceTests.cs",
+              "RelativeToolTip": "Infrastructure.Tests\\Jwt\\JwtServiceTests.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:19:56.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "Application.Tests\\Services\\AuthServiceTests.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeToolTip": "Application.Tests\\Services\\AuthServiceTests.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:08:29.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductRepositoryTests.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure.Tests\\Repositories\\ProductRepositoryTests.cs",
+              "RelativeDocumentMoniker": "Infrastructure.Tests\\Repositories\\ProductRepositoryTests.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure.Tests\\Repositories\\ProductRepositoryTests.cs",
+              "RelativeToolTip": "Infrastructure.Tests\\Repositories\\ProductRepositoryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:03:32.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Identity\\JwtService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Identity\\JwtService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Identity\\JwtService.cs",
+              "RelativeToolTip": "Infrastructure\\Identity\\JwtService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:36:34.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:45:14.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\UnitOfWork.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\UnitOfWork.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:45:26.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductServiceTests.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\Services\\ProductServiceTests.cs",
+              "RelativeDocumentMoniker": "Application.Tests\\Services\\ProductServiceTests.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\Services\\ProductServiceTests.cs",
+              "RelativeToolTip": "Application.Tests\\Services\\ProductServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T04:59:58.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-12T04:27:59.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:20:23.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:54:10.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAADwv1wAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:30:36.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ItemsController.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "API\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAgwAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T09:59:32.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:16:34.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateProductValidator.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Validators\\CreateProductValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\CreateProductValidator.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Validators\\CreateProductValidator.cs",
+              "RelativeToolTip": "Application\\Validators\\CreateProductValidator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T17:38:58.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RefreshTokenRequestDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\RefreshTokenRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\RefreshTokenRequestDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\RefreshTokenRequestDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\RefreshTokenRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:19:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAADwv1cAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:30:53.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T17:09:19.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:57:11.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T17:10:24.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAADwv4QAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T17:36:45.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:29:46.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IItemRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IItemRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IItemRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IItemRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:18:59.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:50:47.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ItemRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\ItemRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Repositories\\ItemRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\ItemRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Repositories\\ItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T09:43:29.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T11:23:30.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwEsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:52:06.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:53:37.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IJwtService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IJwtService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IJwtService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IJwtService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAnwA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:34:41.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TokenDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\TokenDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\TokenDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\TokenDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\TokenDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:18:39.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Identity\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Identity\\JwtSettings.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Identity\\JwtSettings.cs",
+              "RelativeToolTip": "Infrastructure\\Identity\\JwtSettings.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:34:00.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RefreshTokenConfiguration.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA/wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:21:13.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAABRwB8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-11T16:43:21.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:18:21.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\RefreshToken.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\RefreshToken.cs",
+              "RelativeToolTip": "Domain\\Entities\\RefreshToken.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:17:00.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T09:42:19.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ItemService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Services\\ItemService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\ItemService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Services\\ItemService.cs",
+              "RelativeToolTip": "Application\\Services\\ItemService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwBQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T09:46:06.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IItemService.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IItemService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IItemService.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Interfaces\\IItemService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:20:11.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductProfile.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Mapping\\ProductProfile.cs",
+              "RelativeDocumentMoniker": "Application\\Mapping\\ProductProfile.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Mapping\\ProductProfile.cs",
+              "RelativeToolTip": "Application\\Mapping\\ProductProfile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T17:19:15.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ItemProfile.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Mapping\\ItemProfile.cs",
+              "RelativeDocumentMoniker": "Application\\Mapping\\ItemProfile.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Mapping\\ItemProfile.cs",
+              "RelativeToolTip": "Application\\Mapping\\ItemProfile.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:24:41.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UpdateItemDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\UpdateItemDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\UpdateItemDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\UpdateItemDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\UpdateItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:21:41.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ItemConfiguration.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\ItemConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Configurations\\ItemConfiguration.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\ItemConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Configurations\\ItemConfiguration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:23:26.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CreateItemDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\CreateItemDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\CreateItemDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\CreateItemDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\CreateItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:18:03.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ItemDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\ItemDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ItemDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\ItemDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\ItemDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:17:38.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\Item.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Item.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\Item.cs",
+              "RelativeToolTip": "Domain\\Entities\\Item.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:16:48.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:18:29.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T17:08:21.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:51:16.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\UpdateProductDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\UpdateProductDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:51:51.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\CreateProductDto.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\DTOs\\CreateProductDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\CreateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:50:48.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Infrastructure.Tests\\UnitTest1.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Infrastructure.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Infrastructure.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:32:19.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Application.Tests\\UnitTest1.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Application.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:31:56.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Domain\\Class1.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Domain\\Class1.cs",
+              "RelativeToolTip": "Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:30:14.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Application\\Class1.cs",
+              "ToolTip": "D:\\Practice\\CrnAssessment\\CRN\\Application\\Class1.cs",
+              "RelativeToolTip": "Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:29:40.163Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+D:\Practice\CrnAssessment\CRN\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Practice\CrnAssessment\CRN\Domain\bin\Debug\net8.0\Domain.dll
+D:\Practice\CrnAssessment\CRN\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\Domain.dll
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Practice\CrnAssessment\CRN\Domain\obj\Debug\net8.0\ref\Domain.dll
